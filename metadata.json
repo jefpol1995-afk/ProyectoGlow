@@ -1,0 +1,6 @@
+{
+  "name": "GlowHome",
+  "description": "Plataforma de reservas de servicios de belleza y bienestar a domicilio",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

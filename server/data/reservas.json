@@ -1,0 +1,100 @@
+[
+  {
+    "id": "BK-9042",
+    "items": [
+      {
+        "id": "item-1",
+        "service": {
+          "id": "srv-1",
+          "name": "Spa Manicure + Pedicure Rusa Semipermanente",
+          "category": "uñas",
+          "categoryLabel": "Uñas & Manicure",
+          "durationMinutes": 90,
+          "originalPrice": 45,
+          "discountPrice": 35,
+          "description": "Experiencia completa de exfoliación orgánica...",
+          "includes": ["Limpieza y limado de uñas", "Esmaltado semipermanente"],
+          "image": "https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&q=80&w=600&h=400",
+          "recommendedProfessional": {
+            "id": "prof-2",
+            "name": "Camila Rodríguez",
+            "role": "Nail Artist Specialist",
+            "rating": 4.95,
+            "reviewsCount": 189,
+            "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&q=80&w=300&h=300",
+            "bio": "Apasionada por la manicura rusa",
+            "specialties": ["Manicure Rusa"],
+            "location": "Centro & Sur",
+            "isAvailable": true,
+            "phone": "+593 99 876 5432"
+          },
+          "rating": 4.97,
+          "reviewsCount": 230
+        },
+        "selectedProfessional": {
+          "id": "prof-2",
+          "name": "Camila Rodríguez",
+          "role": "Nail Artist Specialist",
+          "rating": 4.95,
+          "reviewsCount": 189,
+          "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&q=80&w=300&h=300",
+          "bio": "Apasionada por la manicura rusa",
+          "specialties": ["Manicure Rusa"],
+          "location": "Centro & Sur",
+          "isAvailable": true,
+          "phone": "+593 99 876 5432"
+        },
+        "selectedDate": "2026-08-11",
+        "selectedTime": "18:30",
+        "sessionsCount": 1,
+        "pricePerSession": 35,
+        "totalPrice": 35
+      }
+    ],
+    "userAddress": "Av. de los Granados N34-12 y Cumbayá",
+    "addressReference": "Edificio Alambra, Apto 4B",
+    "contactPhone": "+593 99 234 5678",
+    "paymentMethod": "card",
+    "paymentDetails": {
+      "cardLast4": "4242",
+      "cardHolder": "Sofía Benítez"
+    },
+    "totalAmount": 35,
+    "pointsEarned": 35,
+    "status": "en_camino",
+    "statusHistory": [
+      {
+        "status": "recibida",
+        "timestamp": "2026-08-11 17:45",
+        "note": "Reserva recibida en el sistema"
+      },
+      {
+        "status": "profesional_asignado",
+        "timestamp": "2026-08-11 17:50",
+        "note": "Camila Rodríguez aceptó la reserva"
+      },
+      {
+        "status": "en_camino",
+        "timestamp": "2026-08-11 18:05",
+        "note": "GlowHome On The Way: Camila está desplazándose a tu domicilio"
+      }
+    ],
+    "assignedProfessional": {
+      "id": "prof-2",
+      "name": "Camila Rodríguez",
+      "role": "Nail Artist Specialist",
+      "rating": 4.95,
+      "reviewsCount": 189,
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&q=80&w=300&h=300",
+      "bio": "Apasionada por la manicura rusa",
+      "specialties": ["Manicure Rusa"],
+      "location": "Centro & Sur",
+      "isAvailable": true,
+      "phone": "+593 99 876 5432"
+    },
+    "estimatedArrivalMinutes": 12,
+    "createdAt": "2026-08-11T17:45:00Z",
+    "scheduledDate": "2026-08-11",
+    "scheduledTime": "18:30"
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "id": "pts-1",
+    "date": "2026-08-01",
+    "points": 100,
+    "type": "earn",
+    "description": "Bienvenida a GlowHome Club de Puntos"
+  },
+  {
+    "id": "pts-2",
+    "date": "2026-08-05",
+    "points": 180,
+    "type": "earn",
+    "description": "Reserva completada #BK-8821 Spa Manicure & Pedicure"
+  },
+  {
+    "id": "pts-3",
+    "date": "2026-08-08",
+    "points": -40,
+    "type": "redeem",
+    "description": "Canje en Ruleta GlowPoints: 20% descuento en Masaje"
+  }
+]

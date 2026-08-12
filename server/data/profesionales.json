@@ -1,0 +1,54 @@
+[
+  {
+    "id": "prof-1",
+    "name": "Valentina Mendoza",
+    "role": "Master Stylist & Colorista",
+    "rating": 4.98,
+    "reviewsCount": 142,
+    "avatar": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=300&h=300",
+    "bio": "Especialista con más de 8 años en estilismo a domicilio, balayage y peinados para eventos especiales.",
+    "specialties": ["Peinado", "Corte Dama", "Balayage", "Tratamientos Capilares"],
+    "location": "Sector Norte & Valles",
+    "isAvailable": true,
+    "phone": "+593 99 123 4567"
+  },
+  {
+    "id": "prof-2",
+    "name": "Camila Rodríguez",
+    "role": "Nail Artist Specialist",
+    "rating": 4.95,
+    "reviewsCount": 189,
+    "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&q=80&w=300&h=300",
+    "bio": "Apasionada por la manicura rusa, spa de manos y diseño de uñas acrílicas y semipermanentes.",
+    "specialties": ["Manicure Rusa", "Pedicure Spa", "Nail Art", "Soft Gel"],
+    "location": "Centro & Sur",
+    "isAvailable": true,
+    "phone": "+593 99 876 5432"
+  },
+  {
+    "id": "prof-3",
+    "name": "Mateo Silva",
+    "role": "Terapeuta Holístico & Masajista",
+    "rating": 4.99,
+    "reviewsCount": 210,
+    "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=300&h=300",
+    "bio": "Certificado en masajes descontracturantes, piedras volcánicas y bambuterapia relajante.",
+    "specialties": ["Masaje Descontracturante", "Relajante", "Piedras Volcánicas", "Drenaje Linfático"],
+    "location": "Cobertura Total",
+    "isAvailable": true,
+    "phone": "+593 98 444 3322"
+  },
+  {
+    "id": "prof-4",
+    "name": "David Morales",
+    "role": "Barbero Executive & Visagista",
+    "rating": 4.92,
+    "reviewsCount": 115,
+    "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=300&h=300",
+    "bio": "Cortes modernos, perfilado de barba con toalla caliente y tratamiento facial revitalizante para caballeros.",
+    "specialties": ["Corte Barba Premium", "Fade", "Ritual Toalla Caliente", "Limpieza Facial"],
+    "location": "Sector Centro Norte",
+    "isAvailable": true,
+    "phone": "+593 99 555 1122"
+  }
+]

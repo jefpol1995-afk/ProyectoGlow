@@ -1,0 +1,10 @@
+{
+  "id": "usr-100",
+  "name": "Sofía Benítez",
+  "email": "sofia.benitez@example.com",
+  "phone": "+593 99 234 5678",
+  "address": "Av. de los Granados N34-12 y Cumbayá",
+  "addressReference": "Edificio Alambra, Apto 4B, frente al parque",
+  "glowPoints": 240,
+  "wishlistIds": ["srv-1", "srv-3", "srv-5"]
+}
